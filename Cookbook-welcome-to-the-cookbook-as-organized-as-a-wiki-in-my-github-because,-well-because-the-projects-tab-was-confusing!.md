@@ -1,1 +1,1 @@
-``Welcome to the cookbook wiki!
+welcome to the cookbook as organized as a wiki in my github because, well because the projects tab was confusing!
